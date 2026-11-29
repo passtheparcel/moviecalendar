@@ -326,7 +326,7 @@
       "InNumbers": "Y",
       "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Dec 11 limited confirmed by Wikipedia, The Numbers, MUBI. Berlinale Feb 15 2026, Austria Apr 17, Germany Apr 30. Not on IMDb calendar - calendar is incomplete. IMDb ID tt25399154 verified by opening IMDb page (Schleinzer / Hüller, MUBI Dec 11).",
+      "Notes": "Dec 11 limited confirmed by Wikipedia, The Numbers, MUBI. Berlinale Feb 15 2026, Austria Apr 17, Germany Apr 30. Not on IMDb calendar - calendar is incomplete. IMDb ID tt25399154 verified by opening IMDb page (Schleinzer / H\u00fcller, MUBI Dec 11).",
       "TrackDates": "2026-12-10, 2026-12-11"
     },
     {
@@ -463,7 +463,7 @@
       "Distributor": "Paramount Pictures",
       "MajorDistributor": "Y",
       "ReleaseType": "Wide",
-      "TicketsOnSale": null,
+      "TicketsOnSale": "2026-12-08",
       "PreviewDate": "2026-12-24",
       "IMDbID": "tt30093348",
       "InFirstShowing": "Y",
