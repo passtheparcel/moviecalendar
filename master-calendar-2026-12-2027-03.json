@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-23",
-  "window": "2026-12-01 to 2027-03-31",
+  "generated": "2026-11-30",
+  "window": "2026-11-25 to 2027-04-30",
   "scope": "Wide-only plus notable limited from major/mini-major distributors; wide expansions ignored; re-releases excluded for now",
   "sources": [
-    "FirstShowing.net release schedules 2026/2027 (cross-check; pages as crawled 2026-10-14, fetched 2026-11-23)",
-    "The Numbers release schedule",
-    "IMDb US calendar"
+    "The Numbers release schedule (live, 2026-11-30)",
+    "FirstShowing.net release schedules 2026/2027 (cross-check; pages as crawled 2026-10-14)",
+    "IMDb US calendar (blocked 2026-11-30: site refuses AI-agent access; not checked)"
   ],
-  "count": 92,
+  "count": 96,
   "fields": [
     "ReleaseDate",
     "Title",
@@ -59,22 +59,6 @@
     },
     {
       "ReleaseDate": "2026-11-25",
-      "Title": "Hershey",
-      "Distributor": "Angel Studios",
-      "MajorDistributor": "Y",
-      "ReleaseType": "Wide",
-      "TicketsOnSale": null,
-      "PreviewDate": "2026-11-24",
-      "IMDbID": "tt17055444",
-      "InFirstShowing": "Y",
-      "InNumbers": "Y",
-      "InIMDb": "Y",
-      "Status": "Decided",
-      "Notes": "Thanksgiving week. IMDb page opened and verified: Mark Waters, Finn Wittrock as Milton Hershey, Nov 25 2026. Non-Friday (Wednesday) release - tracking dates to be decided by user.",
-      "TrackDates": null
-    },
-    {
-      "ReleaseDate": "2026-11-25",
       "Title": "Hexed",
       "Distributor": "Walt Disney",
       "MajorDistributor": "Y",
@@ -103,6 +87,22 @@
       "InIMDb": "Y",
       "Status": "Decided",
       "Notes": "Thanksgiving week, IMAX-only 2-week run Nov 25; Netflix streaming Dec 23. IMDb main date is Dec 23 (streaming); IMAX Nov 25 confirmed by IMDb page note and The Numbers. Non-Friday (Wednesday) release - tracking dates to be decided by user.",
+      "TrackDates": null
+    },
+    {
+      "ReleaseDate": "2026-11-26",
+      "Title": "Hershey",
+      "Distributor": "Angel Studios",
+      "MajorDistributor": "Y",
+      "ReleaseType": "Wide",
+      "TicketsOnSale": null,
+      "PreviewDate": "2026-11-25",
+      "IMDbID": "tt17055444",
+      "InFirstShowing": "Y",
+      "InNumbers": "Y",
+      "InIMDb": "Y",
+      "Status": "Decided",
+      "Notes": "Thanksgiving week. IMDb page opened and verified: Mark Waters, Finn Wittrock as Milton Hershey, Nov 25 2026. MOVED Nov 25 -> Nov 26: The Numbers moved it Nov 27 and records box office from Nov 26 only ($2,945,196 opening day, 2,275 theaters); Deadline reports the official opening Thu Nov 26 after Wed early shows. Angel's own page still bills Nov 25. Non-Friday (Thursday) release - tracking dates to be decided by user.",
       "TrackDates": null
     },
     {
@@ -214,7 +214,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2026-12-03, 2026-12-04"
     },
     {
@@ -230,7 +230,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2026-12-03, 2026-12-04"
     },
     {
@@ -246,7 +246,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2026-12-03, 2026-12-04"
     },
     {
@@ -374,7 +374,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2026-12-17, 2026-12-18"
     },
     {
@@ -390,7 +390,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2026-12-17, 2026-12-18"
     },
     {
@@ -422,7 +422,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Dec 25 select theaters confirmed by Neon trailer / poster; wide Jan 8 2027. Both dates were right - different stages. IMDb Jan 8 is the wide date.",
+      "Notes": "Dec 25 select theaters confirmed by Neon trailer / poster; wide Jan 8 2027. Both dates were right - different stages. IMDb Jan 8 is the wide date. Re-checked Nov 30, 2026: The Numbers lists it Wide, but Neon's own poster/trailer ('In select theaters Christmas Day, everywhere January 8') and Metacritic confirm Limited Dec 25, wide Jan 8 2027.",
       "TrackDates": "2026-12-24, 2026-12-25"
     },
     {
@@ -438,7 +438,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2026-12-24, 2026-12-25"
     },
     {
@@ -470,7 +470,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2026-12-24, 2026-12-25"
     },
     {
@@ -486,7 +486,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2026-12-24, 2026-12-25"
     },
     {
@@ -534,7 +534,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-07, 2027-01-08"
     },
     {
@@ -550,7 +550,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-07, 2027-01-08"
     },
     {
@@ -598,7 +598,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-14, 2027-01-15"
     },
     {
@@ -614,7 +614,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-14, 2027-01-15"
     },
     {
@@ -650,6 +650,22 @@
       "TrackDates": "2027-01-14, 2027-01-15"
     },
     {
+      "ReleaseDate": "2027-01-15",
+      "Title": "The Take",
+      "Distributor": "Netflix",
+      "MajorDistributor": "Y",
+      "ReleaseType": "Limited",
+      "TicketsOnSale": null,
+      "PreviewDate": "2027-01-14",
+      "IMDbID": null,
+      "InFirstShowing": "N",
+      "InNumbers": "Y",
+      "InIMDb": "",
+      "Status": "Decided",
+      "Notes": "Netflix heist thriller, dir. Fernando Meirelles; Denzel Washington, Robert Pattinson, Daisy Edgar-Jones. Formerly 'Here Comes the Flood'. Select theaters + Netflix Jan 15, 2027 per Netflix / Collider / Metacritic. IMDb ID not yet confirmed - IMDb calendar check blocked Nov 30, 2026 (IMDb refuses AI-agent access).",
+      "TrackDates": "2027-01-14, 2027-01-15"
+    },
+    {
       "ReleaseDate": "2027-01-22",
       "Title": "Air Bud Returns",
       "Distributor": "Cineverse",
@@ -662,7 +678,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-21, 2027-01-22"
     },
     {
@@ -678,7 +694,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-21, 2027-01-22"
     },
     {
@@ -694,7 +710,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-21, 2027-01-22"
     },
     {
@@ -726,7 +742,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-28, 2027-01-29"
     },
     {
@@ -742,7 +758,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-28, 2027-01-29"
     },
     {
@@ -758,7 +774,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-01-28, 2027-01-29"
     },
     {
@@ -774,7 +790,23 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
+      "TrackDates": "2027-01-28, 2027-01-29"
+    },
+    {
+      "ReleaseDate": "2027-01-29",
+      "Title": "Maserati: The Brothers",
+      "Distributor": "Magenta Light Studios",
+      "MajorDistributor": "N",
+      "ReleaseType": "Wide",
+      "TicketsOnSale": null,
+      "PreviewDate": "2027-01-28",
+      "IMDbID": "tt33988336",
+      "InFirstShowing": "N",
+      "InNumbers": "Y",
+      "InIMDb": "",
+      "Status": "Decided",
+      "Notes": "Jan 29 wide per The Numbers / Wikipedia / trailer (Nov 2026). Biopic of the Maserati brothers, dir. Bobby Moresco; Al Pacino, Anthony Hopkins, Jessica Alba, Andy Garcia. Italian release Oct 15, 2026; US Jan 29, 2027. Wikipedia and MovieInsider call the US release limited; Wide kept per The Numbers (backbone for Wide/Limited). IMDb ID tt33988336 from search reference to the IMDb title page (title/description match); IMDb calendar check blocked Nov 30, 2026 (IMDb refuses AI-agent access), so InIMDb not verified.",
       "TrackDates": "2027-01-28, 2027-01-29"
     },
     {
@@ -790,7 +822,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-04, 2027-02-05"
     },
     {
@@ -806,7 +838,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Decided - moved to Feb 5",
-      "Notes": "Originally Jan 29 per Deadline Jun 2026; moved to Feb 5 2027 per Wikipedia / Rotten Tomatoes / trailer. The Numbers Jan 29 is outdated. FirstShowing still lists Jan 29; Feb 5 kept per Wikipedia / Rotten Tomatoes / trailer.",
+      "Notes": "Originally Jan 29 per Deadline Jun 2026; moved to Feb 5 2027 per Wikipedia / Rotten Tomatoes / trailer. The Numbers Jan 29 is outdated. FirstShowing still lists Jan 29; Feb 5 kept per Wikipedia / Rotten Tomatoes / trailer. Re-checked Nov 30, 2026: The Numbers and FirstShowing still list Jan 29, but both are outdated - Lionsgate's trailer (Nov 5, 2026) and Wikipedia confirm Feb 5; Jan 29 was the original date.",
       "TrackDates": "2027-02-04, 2027-02-05"
     },
     {
@@ -838,7 +870,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-04, 2027-02-05"
     },
     {
@@ -854,7 +886,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-04, 2027-02-05"
     },
     {
@@ -870,7 +902,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-11, 2027-02-12"
     },
     {
@@ -918,7 +950,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-11, 2027-02-12"
     },
     {
@@ -950,7 +982,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-18, 2027-02-19"
     },
     {
@@ -966,7 +998,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-18, 2027-02-19"
     },
     {
@@ -998,7 +1030,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-18, 2027-02-19"
     },
     {
@@ -1014,7 +1046,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-25, 2027-02-26"
     },
     {
@@ -1030,7 +1062,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-25, 2027-02-26"
     },
     {
@@ -1046,7 +1078,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-02-25, 2027-02-26"
     },
     {
@@ -1062,7 +1094,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-03-04, 2027-03-05"
     },
     {
@@ -1078,7 +1110,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-03-04, 2027-03-05"
     },
     {
@@ -1126,7 +1158,23 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
+      "TrackDates": "2027-03-04, 2027-03-05"
+    },
+    {
+      "ReleaseDate": "2027-03-05",
+      "Title": "Bedford Park",
+      "Distributor": "Sony Pictures Classics",
+      "MajorDistributor": "Y",
+      "ReleaseType": "Limited",
+      "TicketsOnSale": null,
+      "PreviewDate": "2027-03-04",
+      "IMDbID": null,
+      "InFirstShowing": "N",
+      "InNumbers": "Y",
+      "InIMDb": "",
+      "Status": "Decided",
+      "Notes": "Sundance 2026 Special Jury Award for Debut Feature, dir. Stephanie Ahn; Moon Choi, Son Suk-ku. Awards-qualifying run Dec 11, 2026 NY/LA; nationwide Mar 5, 2027 per SPC. IMDb ID not yet confirmed - IMDb calendar check blocked Nov 30, 2026 (IMDb refuses AI-agent access).",
       "TrackDates": "2027-03-04, 2027-03-05"
     },
     {
@@ -1158,7 +1206,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-03-11, 2027-03-12"
     },
     {
@@ -1206,7 +1254,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-03-18, 2027-03-19"
     },
     {
@@ -1222,7 +1270,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-03-18, 2027-03-19"
     },
     {
@@ -1238,7 +1286,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-03-18, 2027-03-19"
     },
     {
@@ -1254,7 +1302,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-03-25, 2027-03-26"
     },
     {
@@ -1270,7 +1318,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": null,
+      "Notes": "",
       "TrackDates": "2027-03-25, 2027-03-26"
     },
     {
@@ -1383,6 +1431,22 @@
       "InIMDb": "Y",
       "Status": "Decided",
       "Notes": "Apr 9 wide per The Numbers / FirstShowing. IMDb ID verified by opening IMDb page (Sam Esmail; Elizabeth Olsen / Julia Roberts / Eddie Redmayne).",
+      "TrackDates": "2027-04-08, 2027-04-09"
+    },
+    {
+      "ReleaseDate": "2027-04-09",
+      "Title": "The Trip to the Northern Lights",
+      "Distributor": "IFC Entertainment Group",
+      "MajorDistributor": "Y",
+      "ReleaseType": "Limited",
+      "TicketsOnSale": null,
+      "PreviewDate": "2027-04-08",
+      "IMDbID": "tt1698441",
+      "InFirstShowing": "N",
+      "InNumbers": "Y",
+      "InIMDb": "",
+      "Status": "Decided",
+      "Notes": "Fifth Trip film, dir. Michael Winterbottom; Steve Coogan / Rob Brydon. IFC acquired US rights Nov 25, 2026; Apr 9, 2027 theatrical per Deadline / Screen Daily. IMDb ID tt1698441 from the official trailer's IMDb link; the title is a TV series cut to a 107-min feature for US theatrical, so the ID may point at the series entry. IMDb calendar check blocked Nov 30, 2026 (IMDb refuses AI-agent access), so InIMDb not verified.",
       "TrackDates": "2027-04-08, 2027-04-09"
     },
     {

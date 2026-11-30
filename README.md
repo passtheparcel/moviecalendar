@@ -27,7 +27,8 @@ adjudicated date, with the reasoning in the Notes column.
 `TicketsOnSale` is a YYYY-MM-DD date when a ticket-sale date is known for
 a title (from the user's Patreon ticket-sale emails, matched by title),
 blank otherwise. Known so far: Jumanji: Open World Nov 30, 2026; The Angry
-Birds Movie 3 Dec 3, 2026; The Beekeeper 2 Dec 18, 2026.
+Birds Movie 3 Dec 3, 2026; Mr. Irrelevant Dec 8, 2026; The Beekeeper 2
+Dec 18, 2026.
 
 `PreviewDate` is the day before `ReleaseDate` (YYYY-MM-DD) for every row —
 previews typically run the evening before a release. It is derived from the
