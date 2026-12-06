@@ -41,6 +41,21 @@ e.g. "2026-12-24, 2026-12-25". For a non-Friday release it is left blank
 until the user decides what dates to track — those titles are flagged in
 Notes as "Non-Friday release - tracking dates to be decided".
 
+Box office (added Dec 6, 2026): `OpeningWeekend3Day` is the domestic
+Fri–Sun 3-day gross in dollars (plain integer, no $ or commas), from Box
+Office Mojo / The Numbers finals where available, estimates while the
+weekend is still being reported. `OpeningScreens` is the opening theater
+count. `InternationalThroughWeekend` is the total international gross
+through that opening weekend in dollars (0 where there was no international
+release yet, blank where no figure was reported). For Wednesday/Thursday
+openings the 3-day is still Fri–Sun, and the longer opening frame is noted
+in Notes — e.g. a 5-day Wed–Sun total for a Wednesday release, or a 4-day
+Thu–Sun total for a Thursday release.
+
+One-week hold: a title stays in the file for a week after its release so
+its opening weekend can be recorded, then drops off on the first Monday
+refresh where its ReleaseDate is more than 7 days old.
+
 ## Files
 
 - `master-calendar-2026-12-2027-03.csv` — the master list, sorted by date
