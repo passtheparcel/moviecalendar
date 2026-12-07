@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "window": "2026-11-25 to 2027-04-30",
   "scope": "Wide-only plus notable limited from major/mini-major distributors; wide expansions ignored; re-releases excluded for now",
   "sources": [
-    "The Numbers release schedule (live, 2026-11-30)",
+    "The Numbers release schedule (live, 2026-12-07)",
     "FirstShowing.net release schedules 2026/2027 (cross-check; pages as crawled 2026-10-14)",
-    "IMDb US calendar (live browser, 2026-11-30)"
+    "IMDb US calendar (live browser Dec 7, 2026 (first calendar load hit Amazon SSO AI-agent refusal, then loaded normally))"
   ],
-  "count": 96,
+  "count": 92,
   "fields": [
     "ReleaseDate",
     "Title",
@@ -17,6 +17,9 @@
     "TicketsOnSale",
     "PreviewDate",
     "TrackDates",
+    "OpeningWeekend3Day",
+    "OpeningScreens",
+    "InternationalThroughWeekend",
     "IMDbID",
     "InFirstShowing",
     "InNumbers",
@@ -26,156 +29,42 @@
   ],
   "releases": [
     {
-      "ReleaseDate": "2026-11-25",
-      "Title": "All of a Sudden",
-      "Distributor": "Neon",
-      "MajorDistributor": "Y",
-      "ReleaseType": "Limited",
-      "TicketsOnSale": null,
-      "PreviewDate": "2026-11-24",
-      "TrackDates": null,
-      "OpeningWeekend3Day": "34821",
-      "OpeningScreens": "2",
-      "InternationalThroughWeekend": "0",
-      "IMDbID": "tt36834996",
-      "InFirstShowing": "Y",
-      "InNumbers": "Y",
-      "InIMDb": "Y",
-      "Status": "Decided",
-      "Notes": "Thanksgiving week. IMDb page opened and verified: Ryusuke Hamaguchi, Virginie Efira, Nov 25 2026. Non-Friday (Wednesday) release - tracking dates to be decided by user. Opening 3-day $34,821 (Mojo final); 5-day domestic $45,864; no intl reported."
-    },
-    {
-      "ReleaseDate": "2026-11-25",
-      "Title": "Focker-in-Law",
-      "Distributor": "Universal",
-      "MajorDistributor": "Y",
-      "ReleaseType": "Wide",
-      "TicketsOnSale": null,
-      "PreviewDate": "2026-11-24",
-      "TrackDates": null,
-      "OpeningWeekend3Day": "25611325",
-      "OpeningScreens": "3382",
-      "InternationalThroughWeekend": "21000000",
-      "IMDbID": "tt34966140",
-      "InFirstShowing": "Y",
-      "InNumbers": "Y",
-      "InIMDb": "Y",
-      "Status": "Decided",
-      "Notes": "Thanksgiving week. IMDb page opened and verified: John Hamburg, Ben Stiller / Robert De Niro / Ariana Grande, Nov 25 2026. Non-Friday (Wednesday) release - tracking dates to be decided by user. Opening 3-day $25,611,325 (Mojo final); 5-day Wed-Sun domestic $38,653,345; intl $21M est (AP/Screen Daily)."
-    },
-    {
-      "ReleaseDate": "2026-11-25",
-      "Title": "Hexed",
-      "Distributor": "Walt Disney",
-      "MajorDistributor": "Y",
-      "ReleaseType": "Wide",
-      "TicketsOnSale": null,
-      "PreviewDate": "2026-11-24",
-      "TrackDates": null,
-      "OpeningWeekend3Day": "20126427",
-      "OpeningScreens": "3725",
-      "InternationalThroughWeekend": "25000000",
-      "IMDbID": "tt38077943",
-      "InFirstShowing": "Y",
-      "InNumbers": "Y",
-      "InIMDb": "Y",
-      "Status": "Decided",
-      "Notes": "Thanksgiving week. IMDb page opened and verified: Jason Hand / Fawn Veerasunthorn / Josie Trinidad, Hailee Steinfeld, Nov 25 2026. Non-Friday (Wednesday) release - tracking dates to be decided by user. Opening 3-day $20,126,427 (Mojo final); 5-day Wed-Sun domestic $32,010,902; intl $25M est (AP)."
-    },
-    {
-      "ReleaseDate": "2026-11-25",
-      "Title": "The Further Mis-Adventures of Cliff Booth",
-      "Distributor": "Netflix",
-      "MajorDistributor": "Y",
-      "ReleaseType": "Limited",
-      "TicketsOnSale": null,
-      "PreviewDate": "2026-11-24",
-      "TrackDates": null,
-      "OpeningWeekend3Day": "2596927",
-      "OpeningScreens": "252",
-      "InternationalThroughWeekend": "1640000",
-      "IMDbID": "tt36408401",
-      "InFirstShowing": "Y",
-      "InNumbers": "Y",
-      "InIMDb": "Y",
-      "Status": "Decided",
-      "Notes": "Thanksgiving week, IMAX-only 2-week run Nov 25; Netflix streaming Dec 23. IMDb main date is Dec 23 (streaming); IMAX Nov 25 confirmed by IMDb page note and The Numbers. Non-Friday (Wednesday) release - tracking dates to be decided by user. Opening 3-day $2,596,927 (Mojo final, est $2.65M); 5-day domestic $4,102,205; intl ~$1.64M est (WW 5-day $5.8M less domestic)."
-    },
-    {
-      "ReleaseDate": "2026-11-26",
-      "Title": "Hershey",
-      "Distributor": "Angel Studios",
-      "MajorDistributor": "Y",
-      "ReleaseType": "Wide",
-      "TicketsOnSale": null,
-      "PreviewDate": "2026-11-25",
-      "TrackDates": null,
-      "OpeningWeekend3Day": "4063007",
-      "OpeningScreens": "2275",
-      "InternationalThroughWeekend": "0",
-      "IMDbID": "tt17055444",
-      "InFirstShowing": "Y",
-      "InNumbers": "Y",
-      "InIMDb": "Y",
-      "Status": "Decided",
-      "Notes": "Thanksgiving week. IMDb page opened and verified: Mark Waters, Finn Wittrock as Milton Hershey, Nov 25 2026. MOVED Nov 25 -> Nov 26: The Numbers moved it Nov 27 and records box office from Nov 26 only ($2,945,196 opening day, 2,275 theaters); Deadline reports the official opening Thu Nov 26 after Wed early shows. Angel's own page still bills Nov 25. Non-Friday (Thursday) release - tracking dates to be decided by user. Opening 3-day $4,063,007 (Mojo final); 4-day Thu-Sun domestic $7,008,203; no intl yet (intl from Jan 21, 2027)."
-    },
-    {
-      "ReleaseDate": "2026-11-27",
-      "Title": "14th",
-      "Distributor": "Netflix",
-      "MajorDistributor": "Y",
-      "ReleaseType": "Limited",
-      "TicketsOnSale": null,
-      "PreviewDate": "2026-11-26",
-      "TrackDates": "2026-11-26, 2026-11-27",
-      "OpeningWeekend3Day": null,
-      "OpeningScreens": null,
-      "InternationalThroughWeekend": null,
-      "IMDbID": "tt43682722",
-      "InFirstShowing": "N",
-      "InNumbers": "Y",
-      "InIMDb": "Y",
-      "Status": "Decided",
-      "Notes": "Thanksgiving week. IMDb page opened and verified: Ava DuVernay documentary; poster reads 'In Select Theaters November 27 - Netflix | December 4'. IMDb main date is Dec 4 (streaming)."
-    },
-    {
       "ReleaseDate": "2026-12-04",
       "Title": "Above the Below",
       "Distributor": "Lionsgate",
       "MajorDistributor": "Y",
-      "ReleaseType": "Limited",
+      "ReleaseType": "Wide",
       "TicketsOnSale": null,
       "PreviewDate": "2026-12-03",
       "TrackDates": "2026-12-03, 2026-12-04",
-      "OpeningWeekend3Day": 400000,
-      "OpeningScreens": 811,
-      "InternationalThroughWeekend": null,
+      "OpeningWeekend3Day": "400000",
+      "OpeningScreens": "811",
+      "InternationalThroughWeekend": "6172",
       "IMDbID": "tt29634374",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Dec 4 confirmed by Rotten Tomatoes, The Numbers, Lionsgate trailer. Not on IMDb calendar - calendar is incomplete, not a no-release. IMDb ID from search reference to imdb.com/title/tt29634374; not verified by opening IMDb page (IMDb text fetch fails). FirstShowing lists it bold (wide); Limited kept per Rotten Tomatoes / The Numbers / Lionsgate trailer. Opening 3-day $400,000 est (The Numbers, Sun Dec 6); no intl reported yet."
+      "Notes": "Dec 4 confirmed by Rotten Tomatoes, The Numbers, Lionsgate trailer. Not on IMDb calendar - calendar is incomplete, not a no-release. MOVED Limited -> Wide Dec 7, 2026: The Numbers now lists Wide and FirstShowing bolds it; 811 theaters is wide by the 600+ standard. RT's Limited label is outvoted. Opening 3-day $400,000 (The Numbers daily; Mojo weekend $400,000 agrees); intl $6,172 (New Zealand only, The Numbers Dec 7). IMDb ID verified by opening the IMDb title page in the live browser Dec 7, 2026."
     },
     {
       "ReleaseDate": "2026-12-04",
       "Title": "Behemoth!",
       "Distributor": "Searchlight Pictures",
       "MajorDistributor": "Y",
-      "ReleaseType": "Limited",
+      "ReleaseType": "Wide",
       "TicketsOnSale": null,
       "PreviewDate": "2026-12-03",
       "TrackDates": "2026-12-03, 2026-12-04",
-      "OpeningWeekend3Day": 2700000,
-      "OpeningScreens": 2135,
-      "InternationalThroughWeekend": null,
+      "OpeningWeekend3Day": "2700000",
+      "OpeningScreens": "2135",
+      "InternationalThroughWeekend": "104549",
       "IMDbID": "tt36415529",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Patreon lists distributor as Src Opening 3-day $2,700,000 est (TheWrap/Comscore, Sun Dec 6); Deadline reported $2.3M — sources differ."
+      "Notes": "MOVED Limited -> Wide Dec 7, 2026: The Numbers lists Wide (2,135 theaters) and FirstShowing's Oct crawl predates the wide booking. Opening 3-day $2,700,000 (TheWrap/Comscore est, Sun Dec 6; Mojo weekend $2,700,000 agrees); Deadline reported $2.3M \u2014 sources differ. Intl $104,549 (Netherlands + New Zealand, The Numbers Dec 7)."
     },
     {
       "ReleaseDate": "2026-12-04",
@@ -186,15 +75,15 @@
       "TicketsOnSale": null,
       "PreviewDate": "2026-12-03",
       "TrackDates": "2026-12-03, 2026-12-04",
-      "OpeningWeekend3Day": 80527,
-      "OpeningScreens": 584,
-      "InternationalThroughWeekend": null,
+      "OpeningWeekend3Day": "87311",
+      "OpeningScreens": "584",
+      "InternationalThroughWeekend": "80557",
       "IMDbID": "tt11662534",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "IMDb full title: Flavia de Luce: Girl Detective Opening 3-day $80,527 est (Boxoffice Pro / The Numbers, Sun Dec 6); no intl reported yet."
+      "Notes": "IMDb full title: Flavia de Luce: Girl Detective Opening 3-day $87,311 (The Numbers daily Dec 4-6; Sunday est was $80,527; Mojo weekend $58,984 is Fri-Sat only); intl $80,557 (Russia, Apr 30 2026)."
     },
     {
       "ReleaseDate": "2026-12-04",
@@ -205,15 +94,15 @@
       "TicketsOnSale": null,
       "PreviewDate": "2026-12-03",
       "TrackDates": "2026-12-03, 2026-12-04",
-      "OpeningWeekend3Day": 706995,
-      "OpeningScreens": 1060,
+      "OpeningWeekend3Day": "714951",
+      "OpeningScreens": "1060",
       "InternationalThroughWeekend": null,
       "IMDbID": "tt9219630",
       "InFirstShowing": "N",
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Patreon lists as Ketch Opening 3-day $706,995 est (Boxoffice Pro / The Numbers, Sun Dec 6); no intl reported yet."
+      "Notes": "Patreon lists as Ketch Opening 3-day $714,951 (The Numbers daily Dec 4-6: $283,600 + $249,056 + $182,295; Sunday est was $706,995; Mojo weekend $532,656 is Fri-Sat only); no intl reported yet."
     },
     {
       "ReleaseDate": "2026-12-04",
@@ -232,7 +121,7 @@
       "InNumbers": "Y",
       "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Dec 4 limited confirmed by Wikipedia, Rotten Tomatoes, The Numbers. Streaming Dec 18 Netflix. Not on IMDb calendar - calendar is incomplete. IMDb ID from search reference to imdb.com/title/tt18270542."
+      "Notes": "Dec 4 limited confirmed by Wikipedia, Rotten Tomatoes, The Numbers. Streaming Dec 18 Netflix. Not on IMDb calendar - calendar is incomplete. IMDb ID from search reference to imdb.com/title/tt18270542. IMDb ID verified by opening the IMDb title page in the live browser Dec 7, 2026. IMDb poster reads 'IN SELECT THEATERS DECEMBER 4 / NETFLIX DECEMBER 18'; IMDb headline US date is Dec 18 (streaming). Dec 4 limited kept per Wikipedia / RT / The Numbers."
     },
     {
       "ReleaseDate": "2026-12-04",
@@ -262,15 +151,15 @@
       "TicketsOnSale": null,
       "PreviewDate": "2026-12-03",
       "TrackDates": "2026-12-03, 2026-12-04",
-      "OpeningWeekend3Day": 233056,
-      "OpeningScreens": 518,
+      "OpeningWeekend3Day": "233056",
+      "OpeningScreens": "518",
       "InternationalThroughWeekend": null,
       "IMDbID": "tt34382912",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Opening 3-day $233,056 est (Boxoffice Pro / The Numbers, Sun Dec 6); no intl reported yet."
+      "Notes": "Opening 3-day $233,056 (Mojo weekend and The Numbers daily sum agree; The Numbers 'Opening Weekend' metric says $243,143, an internal inconsistency); no intl reported yet."
     },
     {
       "ReleaseDate": "2026-12-04",
@@ -281,15 +170,15 @@
       "TicketsOnSale": null,
       "PreviewDate": "2026-12-03",
       "TrackDates": "2026-12-03, 2026-12-04",
-      "OpeningWeekend3Day": 7500000,
-      "OpeningScreens": 3025,
-      "InternationalThroughWeekend": 4150000,
+      "OpeningWeekend3Day": "7500000",
+      "OpeningScreens": "3025",
+      "InternationalThroughWeekend": "4152000",
       "IMDbID": "tt32432428",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Opening 3-day $7,500,000 est (Boxoffice Pro / The Numbers, Sun Dec 6); intl $4.15M est (global $11.65M less domestic)."
+      "Notes": "Opening 3-day $7,500,000 (Mojo / The Numbers daily agree); intl $4,152,000 (The Numbers, reported Dec 7)."
     },
     {
       "ReleaseDate": "2026-12-11",
@@ -308,7 +197,7 @@
       "InNumbers": "Y",
       "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Dec 11 limited confirmed by Wikipedia, Rotten Tomatoes, Slant, Neon. Cannes Directors' Fortnight May 16 2026. Mrs Dalloway reimagining set in Lagos; Sophie Okonedo, David Oyelowo, Ayo Edebiri. Missed in the first build - caught by the FirstShowing cross-check 2026-11-23. The Numbers lists it Dec 11 as Oscar Qualifying Run, Neon. IMDb ID tt33335610 from search reference (Chlotrudis, director/cast match); not verified by opening IMDb page."
+      "Notes": "Dec 11 limited confirmed by Wikipedia, Rotten Tomatoes, Slant, Neon. Cannes Directors' Fortnight May 16 2026. Mrs Dalloway reimagining set in Lagos; Sophie Okonedo, David Oyelowo, Ayo Edebiri. Missed in the first build - caught by the FirstShowing cross-check 2026-11-23. The Numbers lists it Dec 11 as Oscar Qualifying Run, Neon. IMDb ID tt33335610 from search reference (Chlotrudis, director/cast match); not verified by opening IMDb page. IMDb ID verified by opening the IMDb title page in the live browser Dec 7, 2026."
     },
     {
       "ReleaseDate": "2026-12-11",
@@ -365,7 +254,7 @@
       "InNumbers": "Y",
       "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Dec 11 limited confirmed by Wikipedia, The Numbers, Lionsgate trailer; digital Dec 18. Patreon lists distributor as LGF. Not on IMDb calendar - calendar is incomplete. IMDb ID tt30057115 corroborated by synopsis (1960 Fidel Castro / Hotel Theresa)."
+      "Notes": "Dec 11 limited confirmed by Wikipedia, The Numbers, Lionsgate trailer; digital Dec 18. Patreon lists distributor as LGF. Not on IMDb calendar - calendar is incomplete. IMDb ID tt30057115 corroborated by synopsis (1960 Fidel Castro / Hotel Theresa). IMDb ID verified by opening the IMDb title page in the live browser Dec 7, 2026."
     },
     {
       "ReleaseDate": "2026-12-11",
@@ -384,7 +273,7 @@
       "InNumbers": "Y",
       "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Dec 11 limited confirmed by Wikipedia, The Numbers, MUBI. Berlinale Feb 15 2026, Austria Apr 17, Germany Apr 30. Not on IMDb calendar - calendar is incomplete. IMDb ID tt25399154 verified by opening IMDb page (Schleinzer / Hüller, MUBI Dec 11)."
+      "Notes": "Dec 11 limited confirmed by Wikipedia, The Numbers, MUBI. Berlinale Feb 15 2026, Austria Apr 17, Germany Apr 30. Not on IMDb calendar - calendar is incomplete. IMDb ID tt25399154 verified by opening IMDb page (Schleinzer / H\u00fcller, MUBI Dec 11)."
     },
     {
       "ReleaseDate": "2026-12-11",
@@ -403,7 +292,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Dec 11 limited confirmed by The Numbers / Metacritic / A24 trailer; wide Dec 25 ignored for now. IMDb calendar lists Dec 25 only."
+      "Notes": "Dec 11 limited confirmed by The Numbers / Metacritic / A24 trailer; wide Dec 25 ignored for now. IMDb calendar lists Dec 25 only. Re-checked Dec 7, 2026: IMDb calendar lists Dec 25, 2026 - that is the wide/expansion date; the limited date in this file is kept."
     },
     {
       "ReleaseDate": "2026-12-11",
@@ -498,7 +387,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Dec 25 select theaters confirmed by Neon trailer / poster; wide Jan 8 2027. Both dates were right - different stages. IMDb Jan 8 is the wide date. Re-checked Nov 30, 2026: The Numbers lists it Wide, but Neon's own poster/trailer ('In select theaters Christmas Day, everywhere January 8') and Metacritic confirm Limited Dec 25, wide Jan 8 2027."
+      "Notes": "Dec 25 select theaters confirmed by Neon trailer / poster; wide Jan 8 2027. Both dates were right - different stages. IMDb Jan 8 is the wide date. Re-checked Nov 30, 2026: The Numbers lists it Wide, but Neon's own poster/trailer ('In select theaters Christmas Day, everywhere January 8') and Metacritic confirm Limited Dec 25, wide Jan 8 2027. Re-checked Dec 7, 2026: IMDb calendar lists Jan 8, 2027 - that is the wide/expansion date; the limited date in this file is kept."
     },
     {
       "ReleaseDate": "2026-12-25",
@@ -593,7 +482,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Dec 30 select theaters confirmed by GKIDS announcement; nationwide Jan 15 2027. Both dates were right - different stages. IMDb Jan 15 is the wide date. Patreon lists distributor as GKDS. Non-Friday (Wednesday) release - tracking dates to be decided by user."
+      "Notes": "Dec 30 select theaters confirmed by GKIDS announcement; nationwide Jan 15 2027. Both dates were right - different stages. IMDb Jan 15 is the wide date. Patreon lists distributor as GKDS. Non-Friday (Wednesday) release - tracking dates to be decided by user. Re-checked Dec 7, 2026: IMDb calendar lists Jan 15, 2027 - that is the wide/expansion date; the limited date in this file is kept."
     },
     {
       "ReleaseDate": "2027-01-01",
@@ -651,6 +540,25 @@
       "InIMDb": "Y",
       "Status": "Numbers only",
       "Notes": null
+    },
+    {
+      "ReleaseDate": "2027-01-08",
+      "Title": "Rehearsals for a Revolution",
+      "Distributor": "Sony Pictures Classics",
+      "MajorDistributor": "Y",
+      "ReleaseType": "Limited",
+      "TicketsOnSale": null,
+      "PreviewDate": "2027-01-07",
+      "TrackDates": "2027-01-07, 2027-01-08",
+      "OpeningWeekend3Day": null,
+      "OpeningScreens": null,
+      "InternationalThroughWeekend": null,
+      "IMDbID": "tt41593500",
+      "InFirstShowing": "Y",
+      "InNumbers": "Y",
+      "InIMDb": "N",
+      "Status": "Decided",
+      "Notes": "Jan 8 limited confirmed by Sony Pictures Classics announcement (Sep 15, 2026), The Numbers, FirstShowing, ScreenRant: opens exclusively at Landmark's Nuart Theatre (LA) and Film Forum (NYC), rolls out after; awards-qualifying run in December 2026. Cannes L'Oeil d'Or winner; UK Oscar submission (Best International Feature). Dir. Pegah Ahangarani. IMDb ID tt41593500 verified by opening the IMDb title page Dec 7, 2026, but IMDb lists no Jan 8, 2027 US date (latest US entry is the Dec 4, 2026 LA qualifying run) and the title is absent from the Jan 8 IMDb calendar; Jan 8 kept per SPC's own announcement."
     },
     {
       "ReleaseDate": "2027-01-15",
@@ -745,7 +653,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Jan 15 limited confirmed by Wikipedia, The Numbers, IFC. Oscar-qualifying run Nov 27 2026 NYC IFC Center / Dec 3 LA, regular engagement Jan 15; wide Jan 22 ignored per rule. FirstShowing lists both the Nov 27 qualifying run and Jan 15."
+      "Notes": "Jan 15 limited confirmed by Wikipedia, The Numbers, IFC. Oscar-qualifying run Nov 27 2026 NYC IFC Center / Dec 3 LA, regular engagement Jan 15; wide Jan 22 ignored per rule. FirstShowing lists both the Nov 27 qualifying run and Jan 15. Re-checked Dec 7, 2026: IMDb calendar lists Jan 22, 2027 - that is the wide/expansion date; the limited date in this file is kept."
     },
     {
       "ReleaseDate": "2027-01-15",
@@ -859,7 +767,7 @@
       "InNumbers": "Y",
       "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Jan 22 wide confirmed by Wikipedia, The Numbers, Box Office Mojo. Originally Aug 7 2026. Not on IMDb calendar - calendar is incomplete. IMDb ID from IMDbPro reference to tt8702454."
+      "Notes": "Jan 22 wide confirmed by Wikipedia, The Numbers, Box Office Mojo. Originally Aug 7 2026. Not on IMDb calendar - calendar is incomplete. IMDb ID from IMDbPro reference to tt8702454. IMDb ID verified by opening the IMDb title page in the live browser Dec 7, 2026."
     },
     {
       "ReleaseDate": "2027-01-29",
@@ -992,7 +900,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Decided - moved to Feb 5",
-      "Notes": "Originally Jan 29 per Deadline Jun 2026; moved to Feb 5 2027 per Wikipedia / Rotten Tomatoes / trailer. The Numbers Jan 29 is outdated. FirstShowing still lists Jan 29; Feb 5 kept per Wikipedia / Rotten Tomatoes / trailer. Re-checked Nov 30, 2026: The Numbers and FirstShowing still list Jan 29, but both are outdated - Lionsgate's trailer (Nov 5, 2026) and Wikipedia confirm Feb 5; Jan 29 was the original date."
+      "Notes": "Originally Jan 29 per Deadline Jun 2026; moved to Feb 5 2027 per Wikipedia / Rotten Tomatoes / trailer. The Numbers Jan 29 is outdated. FirstShowing still lists Jan 29; Feb 5 kept per Wikipedia / Rotten Tomatoes / trailer. Re-checked Nov 30, 2026: The Numbers and FirstShowing still list Jan 29, but both are outdated - Lionsgate's trailer (Nov 5, 2026) and Wikipedia confirm Feb 5; Jan 29 was the original date. Re-checked Dec 7, 2026: IMDb calendar lists Feb 5 only (not Jan 29), corroborating Feb 5; The Numbers and FirstShowing still list Jan 29."
     },
     {
       "ReleaseDate": "2027-02-05",
@@ -1011,7 +919,7 @@
       "InNumbers": "Y",
       "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Feb 5 wide confirmed by Wikipedia, The Numbers, Metacritic, Dread Central. Originally announced Q1 2027 only. Not on IMDb calendar - calendar is incomplete. IMDb ID from IMDbPro reference to tt37255755."
+      "Notes": "Feb 5 wide confirmed by Wikipedia, The Numbers, Metacritic, Dread Central. Originally announced Q1 2027 only. Not on IMDb calendar - calendar is incomplete. IMDb ID from IMDbPro reference to tt37255755. IMDb ID verified by opening the IMDb title page in the live browser Dec 7, 2026. IMDb lists only '2027' with no Feb 5 date and the title is absent from the Feb 5 IMDb calendar; Feb 5 kept per Wikipedia / Rotten Tomatoes / Metacritic / Dread Central. InIMDb set N Dec 7, 2026."
     },
     {
       "ReleaseDate": "2027-02-05",
@@ -1128,6 +1036,25 @@
       "Notes": null
     },
     {
+      "ReleaseDate": "2027-02-12",
+      "Title": "Wife & Dog",
+      "Distributor": "Black Bear Pictures",
+      "MajorDistributor": "Y",
+      "ReleaseType": "Wide",
+      "TicketsOnSale": null,
+      "PreviewDate": "2027-02-11",
+      "TrackDates": "2027-02-11, 2027-02-12",
+      "OpeningWeekend3Day": null,
+      "OpeningScreens": null,
+      "InternationalThroughWeekend": null,
+      "IMDbID": "tt32359344",
+      "InFirstShowing": "Y",
+      "InNumbers": "Y",
+      "InIMDb": "Y",
+      "Status": "Numbers only",
+      "Notes": "MOVED Feb 19 -> Feb 12 Dec 7, 2026: Black Bear's trailer (Dec 2, 2026) and Joblo / CBR / ComingSoon / Wikipedia say Feb 12; The Numbers (schedule + movie page) still lists Feb 19, not yet updated; IMDb calendar also Feb 12. Feb 12 kept per the trailer."
+    },
+    {
       "ReleaseDate": "2027-02-19",
       "Title": "2027 Oscar-Nominated Shorts",
       "Distributor": "Roadside Attractions",
@@ -1202,25 +1129,6 @@
       "InIMDb": "N",
       "Status": "Numbers only",
       "Notes": "Feb 19 wide per The Numbers only. No title yet; likely the SCP Foundation anthology Neon announced Oct 1 2026 for 2027 - not confirmed as this slot. No IMDb page."
-    },
-    {
-      "ReleaseDate": "2027-02-19",
-      "Title": "Wife & Dog",
-      "Distributor": "Black Bear Pictures",
-      "MajorDistributor": "Y",
-      "ReleaseType": "Wide",
-      "TicketsOnSale": null,
-      "PreviewDate": "2027-02-18",
-      "TrackDates": "2027-02-18, 2027-02-19",
-      "OpeningWeekend3Day": null,
-      "OpeningScreens": null,
-      "InternationalThroughWeekend": null,
-      "IMDbID": "tt32359344",
-      "InFirstShowing": "Y",
-      "InNumbers": "Y",
-      "InIMDb": "Y",
-      "Status": "Numbers only",
-      "Notes": null
     },
     {
       "ReleaseDate": "2027-02-26",
@@ -1394,12 +1302,31 @@
       "Notes": "Sundance 2026 Special Jury Award for Debut Feature, dir. Stephanie Ahn; Moon Choi, Son Suk-ku. Awards-qualifying run Dec 11, 2026 NY/LA; nationwide Mar 5, 2027 per SPC. IMDb ID tt35504660 verified by live browser Nov 30, 2026; not on IMDb calendar - IMDb lists no US theatrical date (only 2027 South Korea)."
     },
     {
+      "ReleaseDate": "2027-03-05",
+      "Title": "Bad Lieutenant: Tokyo",
+      "Distributor": "Neon",
+      "MajorDistributor": "Y",
+      "ReleaseType": "Limited",
+      "TicketsOnSale": null,
+      "PreviewDate": "2027-03-04",
+      "TrackDates": "2027-03-04, 2027-03-05",
+      "OpeningWeekend3Day": null,
+      "OpeningScreens": null,
+      "InternationalThroughWeekend": null,
+      "IMDbID": "tt36753615",
+      "InFirstShowing": "N",
+      "InNumbers": "Y",
+      "InIMDb": "Y",
+      "Status": "Decided",
+      "Notes": "Mar 5 limited per The Numbers; Neon announced Nov 25, 2026 it will release in US theaters Mar 5, 2027 (Deadline / Joblo). TIFF world premiere Sep 2026; Japan Oct 23, 2026. Dir. Takashi Miike; Shun Oguri, Lily James, Liv Morgan. New entry in the franchise, not a re-release. IMDb ID tt36753615 verified by opening the IMDb title page Dec 7, 2026 (Miike; Mar 5, 2027 US)."
+    },
+    {
       "ReleaseDate": "2027-03-12",
       "Title": "The Chosen Crucifixion",
       "Distributor": "Amazon MGM Studios",
       "MajorDistributor": "Y",
       "ReleaseType": "Wide",
-      "TicketsOnSale": null,
+      "TicketsOnSale": "2027-01-08",
       "PreviewDate": "2027-03-11",
       "TrackDates": "2027-03-11, 2027-03-12",
       "OpeningWeekend3Day": null,
@@ -1410,7 +1337,7 @@
       "InNumbers": "Y",
       "InIMDb": "Y",
       "Status": "Numbers only",
-      "Notes": "IMDb full title: The Chosen: The Crucifixion"
+      "Notes": "IMDb full title: The Chosen: The Crucifixion. Season 6 finale (129 min), exclusively in theaters; trailer unveiled Dec 2, 2026 by Amazon MGM. Season 6 premiered on Prime Video Nov 15, 2026. Tickets on sale Jan 8, 2027 per misterpepp Patreon email Dec 5, 2026. IMDb ID verified by opening the IMDb title page in the live browser Dec 7, 2026."
     },
     {
       "ReleaseDate": "2027-03-12",
