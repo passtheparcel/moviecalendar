@@ -1,8 +1,9 @@
 # Theatrical Release Calendar
 
-Rolling 3-4 month US theatrical release calendar, cross-checked across
-(window currently Nov 25, 2026–Apr 2027; Thanksgiving week added Nov 23,
-2026 and April added Nov 24, 2026 — the file name still says 2026-12, but
+Rolling US theatrical release calendar, cross-checked across
+(window currently Nov 25, 2026–Jun 30, 2027; Thanksgiving week added Nov 23,
+2026, April added Nov 24, 2026, and May–June 2027 added Dec 18, 2026 at
+the user's request — the file name still says 2026-12, but
 the rows start Nov 25):
 - The Numbers release schedule (base: distributor + Wide / Limited)
 - FirstShowing.net release schedules (curated cross-check)
