@@ -1675,12 +1675,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt5795232",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 window extension to Jun 30, 2027. The Numbers Wide, Lionsgate; FirstShowing May 6 (Thursday). Non-Friday (Thursday) release - tracking dates to be decided by user. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension to Jun 30, 2027. The Numbers Wide, Lionsgate; FirstShowing May 6 (Thursday). Non-Friday (Thursday) release - tracking dates to be decided by user."
     },
     {
       "ReleaseDate": "2027-05-07",
@@ -1694,12 +1694,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt38120758",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Focus Features; FirstShowing agrees. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Focus Features; FirstShowing agrees."
     },
     {
       "ReleaseDate": "2027-05-07",
@@ -1713,12 +1713,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt27435653",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, 20th Century Studios; FirstShowing agrees. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, 20th Century Studios; FirstShowing agrees."
     },
     {
       "ReleaseDate": "2027-05-07",
@@ -1732,12 +1732,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt38886307",
       "InFirstShowing": "N",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Ketchup Entertainment (announced Dec 2026); not on FirstShowing Oct 14, 2026 crawl (stale). IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Ketchup Entertainment (announced Dec 2026); not on FirstShowing Oct 14, 2026 crawl (stale). IMDb page shows no US date or Ketchup credit yet (Norway Dec 25, 2026); US date/distributor per The Numbers."
     },
     {
       "ReleaseDate": "2027-05-14",
@@ -1751,12 +1751,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt9198366",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Warner Bros.; FirstShowing agrees. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Warner Bros.; FirstShowing agrees."
     },
     {
       "ReleaseDate": "2027-05-21",
@@ -1770,12 +1770,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt28018076",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Warner Bros.; FirstShowing agrees. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Warner Bros.; FirstShowing agrees."
     },
     {
       "ReleaseDate": "2027-05-21",
@@ -1789,12 +1789,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt36416299",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 window extension. Live-action sequel moved Jun 11 -> May 21, 2027 by Universal Dec 14, 2026 (TheWrap/Deadline), taking The Catch slot (now undated); The Numbers May 21 Wide. FirstShowing Oct 14, 2026 crawl still lists Jun 11 (stale). IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. Live-action sequel moved Jun 11 -> May 21, 2027 by Universal Dec 14, 2026 (TheWrap/Deadline), taking The Catch slot (now undated); The Numbers May 21 Wide. FirstShowing Oct 14, 2026 crawl still lists Jun 11 (stale). IMDb calendar/page still show Jun 11, 2027; kept May 21 per Universal move announced Dec 14, 2026 (TheWrap/Deadline)."
     },
     {
       "ReleaseDate": "2027-05-21",
@@ -1808,12 +1808,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt37457723",
       "InFirstShowing": "N",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "N",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Vertical Entertainment; not on FirstShowing Oct 14, 2026 crawl (stale). IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Vertical Entertainment; not on FirstShowing Oct 14, 2026 crawl (stale). IMDb page shows US 2027 only, no exact date or Vertical credit yet; date/distributor per The Numbers."
     },
     {
       "ReleaseDate": "2027-05-28",
@@ -1827,12 +1827,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt28069611",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Walt Disney; FirstShowing agrees. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Walt Disney; FirstShowing agrees."
     },
     {
       "ReleaseDate": "2027-06-04",
@@ -1846,12 +1846,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt36963968",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Lionsgate; FirstShowing agrees. New prequel, not a re-release. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Lionsgate; FirstShowing agrees. New prequel, not a re-release."
     },
     {
       "ReleaseDate": "2027-06-04",
@@ -1865,12 +1865,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt36972737",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Sony Pictures; FirstShowing agrees. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Sony Pictures; FirstShowing agrees."
     },
     {
       "ReleaseDate": "2027-06-04",
@@ -1884,12 +1884,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt38681919",
       "InFirstShowing": "N",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Viva Pictures; not on FirstShowing Oct 14, 2026 crawl (stale). IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Viva Pictures; not on FirstShowing Oct 14, 2026 crawl (stale)."
     },
     {
       "ReleaseDate": "2027-06-11",
@@ -1903,12 +1903,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt32605118",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Paramount Pictures; FirstShowing agrees. New film (Margaret Qualley/Callum Turner), not a re-release of the 1981 film. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Paramount Pictures; FirstShowing agrees. New film (Margaret Qualley/Callum Turner), not a re-release of the 1981 film."
     },
     {
       "ReleaseDate": "2027-06-18",
@@ -1922,12 +1922,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt16360004",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Agree",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Sony Pictures; FirstShowing agrees (+IMAX). IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Sony Pictures; FirstShowing agrees (+IMAX)."
     },
     {
       "ReleaseDate": "2027-06-25",
@@ -1941,12 +1941,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt27477734",
       "InFirstShowing": "N",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Amazon MGM Studios (Orion Pictures label); Box Office Mojo lists Limited and MovieInsider select NYC/LA - kept Wide per The Numbers backbone, flag for recheck. Not on FirstShowing Oct 14, 2026 crawl (stale). Kim Jee-woon, Theo James/Hoyeon. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Amazon MGM Studios (Orion Pictures label); Box Office Mojo lists Limited and MovieInsider select NYC/LA - kept Wide per The Numbers backbone, flag for recheck. Not on FirstShowing Oct 14, 2026 crawl (stale). Kim Jee-woon, Theo James/Hoyeon."
     },
     {
       "ReleaseDate": "2027-06-25",
@@ -1960,12 +1960,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt20374502",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Warner Bros. as Untitled Oceans Eleven Prequel; FirstShowing lists Ocean's Eleven Prequel Jun 25. Untitled placeholder - no speculated title, IMDb ID left blank."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Warner Bros. as Untitled Oceans Eleven Prequel; FirstShowing lists Ocean's Eleven Prequel Jun 25. Untitled placeholder - no speculated title, IMDb ID left blank. IMDb page title: Untitled Ocean's Prequel."
     },
     {
       "ReleaseDate": "2027-06-30",
@@ -1979,12 +1979,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt6113186",
       "InFirstShowing": "Y",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Universal; FirstShowing agrees. Non-Friday (Wednesday) release - tracking dates to be decided by user. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 window extension. The Numbers Wide, Universal; FirstShowing agrees. Non-Friday (Wednesday) release - tracking dates to be decided by user."
     },
     {
       "ReleaseDate": "2027-06-30",
@@ -1998,12 +1998,12 @@
       "OpeningWeekend3Day": null,
       "OpeningScreens": null,
       "InternationalThroughWeekend": null,
-      "IMDbID": null,
+      "IMDbID": "tt38353588",
       "InFirstShowing": "N",
       "InNumbers": "Y",
-      "InIMDb": null,
+      "InIMDb": "Y",
       "Status": "Decided",
-      "Notes": "Added Dec 18, 2026 when user extended window to Jun 30, 2027 (held since Dec 3, 2026). Announced Nov 30, 2026 by Amazon MGM Studios: exclusively in theaters Jun 30, 2027 (Wednesday), wide per Deadline; feature conclusion of Prime Video series, Jenny Han directing. The Numbers Wide Jun 30; not on FirstShowing Oct 14, 2026 crawl (pre-announcement). Non-Friday (Wednesday) release - tracking dates to be decided by user. IMDb ID pending live-browser verification."
+      "Notes": "Added Dec 18, 2026 when user extended window to Jun 30, 2027 (held since Dec 3, 2026). Announced Nov 30, 2026 by Amazon MGM Studios: exclusively in theaters Jun 30, 2027 (Wednesday), wide per Deadline; feature conclusion of Prime Video series, Jenny Han directing. The Numbers Wide Jun 30; not on FirstShowing Oct 14, 2026 crawl (pre-announcement). Non-Friday (Wednesday) release - tracking dates to be decided by user."
     },
     {
       "ReleaseDate": "2026-11-06",
