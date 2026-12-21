@@ -37,10 +37,9 @@ release date, not sourced per film, so a film with earlier fan previews or
 a different preview pattern may differ.
 
 `TrackDates` is a comma-delimited list of YYYY-MM-DD dates to track for a
-title. For a Friday release it is Thursday (preview) + Friday (release),
-e.g. "2026-12-24, 2026-12-25". For a non-Friday release it is left blank
-until the user decides what dates to track — those titles are flagged in
-Notes as "Non-Friday release - tracking dates to be decided".
+title. For every release, whatever the weekday, it is "PreviewDate,
+ReleaseDate" (preview day + release day), e.g. "2026-12-24, 2026-12-25"
+(user decision Dec 20, 2026).
 
 Box office (added Dec 6, 2026): `OpeningWeekend3Day` is the domestic
 Fri–Sun 3-day gross in dollars (plain integer, no $ or commas), from Box
